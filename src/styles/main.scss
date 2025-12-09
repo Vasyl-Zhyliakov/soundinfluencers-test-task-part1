@@ -1,0 +1,95 @@
+.body {
+  background: url('../images/background-main.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+}
+
+.main {
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  padding-block: 50px;
+}
+
+.loader {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  &__item {
+    width: 12px;
+    background: linear-gradient(
+      107.52deg,
+      #bce8ff 3.56%,
+      rgba(218, 244, 255, 0.94) 50.39%,
+      rgba(191, 216, 255, 0.895) 79.14%,
+      rgba(164, 188, 255, 0.85) 100%
+    );
+    border-radius: 10px;
+    opacity: 0;
+    transform: translateX(10px);
+    animation: slide 3s ease infinite backwards;
+  }
+
+  &__item:nth-child(1) {
+    height: 15px;
+    animation-delay: 0;
+  }
+
+  &__item:nth-child(2) {
+    height: 49px;
+    animation-delay: 0.3s;
+  }
+
+  &__item:nth-child(3) {
+    height: 89px;
+    animation-delay: 0.6s;
+  }
+
+  &__item:nth-child(4) {
+    height: 33px;
+    animation-delay: 0.6s;
+  }
+
+  &__item:nth-child(5) {
+    height: 49px;
+    animation-delay: 0.9s;
+  }
+
+  &__item:nth-child(6) {
+    height: 85px;
+    animation-delay: 0.9s;
+  }
+
+  &__item:nth-child(7) {
+    height: 81px;
+    animation-delay: 1.2s;
+  }
+
+  &__item:nth-child(8) {
+    animation-delay: 1.2s;
+    height: 29px;
+  }
+
+  &__item:nth-child(9) {
+    animation-delay: 1.4s;
+    height: 15px;
+  }
+}
+
+@keyframes slide {
+  0% {
+    opacity: 0;
+    transform: translateX(10px);
+  }
+  50% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+}
