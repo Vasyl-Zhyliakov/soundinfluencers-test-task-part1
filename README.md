@@ -5,7 +5,7 @@
 # Follow these steps to run the project locally:
 
 - Clone the repository:
-  git clone https://github.com/Vasyl-Zhyliakov/Tako.git
+  git clone https://github.com/Vasyl-Zhyliakov/soundinfluencers-test-task-part1.git
 - Navigate to the project directory:
   cd Tako
 - Install the dependencies (Make sure you have Node.js installed):
